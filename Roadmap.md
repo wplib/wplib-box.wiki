@@ -14,7 +14,7 @@ The following are roughly in order of our plans to address:
 
 - [New Installable Types](#new-installable-types)
 - [Box Command Line Interface (CLI) Tool](#box-command-line-interface-cli-tool)
-- [Deployment to Staging and Production](#deployment-to-staging-and-production)
+- [Deployment to Feature, Staging and Production Hosts](#deployment-to-feature-staging-and-production-hosts)
 - [One Box for Many Projects](#one-box-for-many-projects)
 - [Box Automated Testing](#box-automated-testing)
 - [Box RESTful API](#box-restful-api)
@@ -48,7 +48,7 @@ For our roadmap we plan to offer:
 ### Box Command Line Interface (CLI) Tool
 Currently WPLib Box has a [simple `box` command line tool](https://github.com/wplib/box-scripts) that is accessible when running an SSH shell inside the box, accessed via `vagrant ssh`. However we have yet to document that tool because we have plans for a completely redeveloped CLI tool. Our planned CLI tool will run both inside WPLib Box via SSH and also run the same commands from a Mac host terminal. In addition we plan to create an equivalent command line tool for Windows.
 
-### Deployment to Staging and Production
+### Deployment to Feature, Staging and Production Hosts
 A local development server is all well and grand but if you cannot deploy to your staging and/or production environments it leaves much to be desired.
 
 Our goal is to **enable the deployment process to be trivial** for WPLib Box users.
