@@ -1,3 +1,5 @@
+# WPLib Box Installables
+
 Installables are a method to add additional functionality to WPLib Box. These packages can include anything, and any user can create a package.
 
 ## Package Contents
