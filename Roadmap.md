@@ -3,7 +3,7 @@ At this point our _"Roadmap"_ is more of a _**work-in-progress**_ vision documen
 
 _(But if you want to sponsor the project to help us reach a dedicated staff level, please [_contact us..._](http://slackpass.io/wplib))_
 
-###You might be interested in:
+### You might be interested in:
 Before you read about our planned milestones you might be interested in the following background:
 + [Audience](Audience) - Who is WPLib Box for?
 + [Approach](Approach) - What is our development approach _(**prior to version 1.0**)_?
