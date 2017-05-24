@@ -31,3 +31,7 @@ contains: {
   "type": "service/linux"
 }
 ````
+### Container Hosting
+The Docker containers used by our installables are hosted at the [WPLib account on Docker Hub](https://hub.docker.com/u/wplib/).  
+
+
