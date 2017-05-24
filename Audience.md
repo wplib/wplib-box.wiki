@@ -8,6 +8,6 @@ We consider ourselves in the latter category of WordPress developers, and we are
 
 In summary, our goal is for WPLib Box to be: 
 
-> _"Every WordPress professionals **preferred** local development solution."_
+> _"Every WordPress professional's **preferred** local development solution."_
 
 
