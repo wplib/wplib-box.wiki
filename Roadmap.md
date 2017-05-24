@@ -18,6 +18,7 @@ The following are roughly in order of our plans to address:
 - Admin UI
 - Deployment to Staging and Production
 - Multi-project support
+- Automated Testing
 - Future Installable Containers
 - Eliminate use of Vagrant and VirtualBox
 
@@ -79,6 +80,11 @@ Multi-project is our _"holy grail"_, and that which we cannot reach version 1.0 
 Currently WPLib Box is a single project box. But our plan is to move to multi-project where each WordPress installation is a project, which can be a WordPress single-site or multisite install.
 
 Our initial reason for creating WPLib Box is the fact that VVV was very heavy with more than just a few site and so we have a lot of engineering to complete to ensure that WPLib Box continues to feel as light as it does while still being able to support a large number of site in current and prior development.
+
+### Automated Testing
+As developers we know that test-centric development is a best practice, even if we don't always do it. And there are tools like [PHPUnit](https://phpunit.de/), [Behat](http://behat.org/en/latest/) and [Codeception](http://codeception.com/),  that leave little excuse for not using automated testing in your projects
+
+But as far as we know there are not standard testing frameworks for solutions like WPLib Box because there are so few people actually building solutions like WPLib Box.  So we intend to figure this out and probably build our own tools in order that we can deliver new releases which are fully tested in advance.
 
 ### RESTful API
 We envision WPLib Box as containing a set of services that allow very simply configuration and administration of the most common use-cases. For example, adding a project to the box with its own hostname and WordPress installation should be trivially easy, not require the user possess any system administration skills, and it should both _"Just work"_ and _"Never break."_  
