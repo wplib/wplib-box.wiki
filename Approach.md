@@ -1,6 +1,6 @@
 
-# WPLib Box's Development Approach _(prior to version 1.0)_
-
+# WPLib Box's Development Approach 
+_(These principles apply to our process prior to when we reach version 1.0.)_
 ## Frequent Releases
 Our development approach is to create frequent `0.x` releases as we work towards version `1.0`. Currently we plan a new release approximately once every three (3) weeks, although the distance between some releases may take longer as our client obligations override our ability to stay on deadline.
 
