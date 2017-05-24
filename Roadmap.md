@@ -107,6 +107,9 @@ The following are installable containers we have discussed and/or considered. De
 - [ElasticSearch](https://www.elastic.co/products/elasticsearch)
 - [ZeroMQ](http://zeromq.org/)
 - [RabbitMQ](https://www.rabbitmq.com/)
+- [PHPUnit](https://phpunit.de/)
+- [Behat](http://behat.org/en/latest/)
+- [Codeception](http://codeception.com/)
 
 If you don't see what you need on this list, please [**nominate a potential future installable**](https://github.com/wplib/wplib-box/issues/new). And if you are interested in developing it, please be sure to mention then, and also please [join our Slack](https://slackpass.io/wplib) so we can reach out to you to discuss directly.
 
