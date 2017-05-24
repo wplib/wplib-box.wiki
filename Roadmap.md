@@ -12,15 +12,15 @@ Before you read about our planned milestones you might be interested in the foll
 ## Milestones Planned for 1.0
 The following are roughly in order of our plans to address:
 
-- New Installable Types
-- Box Command Line Interface (CLI) Tool
-- RESTful API
-- Admin UI
-- Deployment to Staging and Production
-- Multi-project support
-- Automated Testing
-- Future Installable Containers
-- Eliminate use of Vagrant and VirtualBox
+- [New Installable Types](#new-installable-types)
+- [Box Command Line Interface (CLI) Tool](#box-command-line-interface-cli-tool)
+- [Deployment to Staging and Production](#deployment-to-staging-and-production)
+- [One Box for Many Projects](#one-box-for-many-projects)
+- [Box Automated Testing](#box-automated-testing)
+- [Box RESTful API](#box-restful-api)
+- [Box Admin UI](#box-admin-ui)
+- [Future Installable Containers](#future-installable-containers)
+- [Eliminate use of Vagrant and VirtualBox](#eliminate-use-of-vagrant-and-virtualbox)
 
 ### New Installable Types
 _"[_Installables_](Features#installables)"_ represent the WPLib Box's extension mechanism we use to quickly create new plugin-and-play functionality for WPLib Box, and to empower 3rd party developers to do the same. Currently Installables must be Docker Containers that add functionality to WPLib Box, and [offer one of the following classes of functionality](Features#current-installable-types): `webserver`, `dbserver`, `kvstore` and/or `processvm`.  
@@ -74,26 +74,26 @@ We could also add deployment support these if support is contributed by one of o
 - [SiteGround](https://www.siteground.com/wordpress-hosting.htm), [Liquid Web](https://www.liquidweb.com/wordpress/), [DreamHost](https://www.dreamhost.com/hosting/wordpress/), [Media Temple](https://mediatemple.net/webhosting/wordpress/), [GoDaddy](https://www.godaddy.com/hosting/wordpress-hosting), [Lightning Base](https://lightningbase.com/)
 - [WordPress VIP](https://vip.wordpress.com/), [Microsoft Azure](https://docs.microsoft.com/en-us/azure/app-service-web/app-service-web-create-web-app-from-marketplace) 
 
-### Multi-project 
+### One Box for Many Projects
 Multi-project is our _"holy grail"_, and that which we cannot reach version 1.0 without. 
 
 Currently WPLib Box is a single project box. But our plan is to move to multi-project where each WordPress installation is a project, which can be a WordPress single-site or multisite install.
 
 Our initial reason for creating WPLib Box is the fact that VVV was very heavy with more than just a few site and so we have a lot of engineering to complete to ensure that WPLib Box continues to feel as light as it does while still being able to support a large number of site in current and prior development.
 
-### Automated Testing
+### Box Automated Testing
 As developers we know that test-centric development is a best practice, even if we don't always do it. And there are tools like [PHPUnit](https://phpunit.de/), [Behat](http://behat.org/en/latest/) and [Codeception](http://codeception.com/),  that leave little excuse for not using automated testing in your projects
 
 But as far as we know there are not standard testing frameworks for solutions like WPLib Box because there are so few people actually building solutions like WPLib Box.  So we intend to figure this out and probably build our own tools in order that we can deliver new releases which are fully tested in advance.
 
-### RESTful API
+### Box RESTful API
 We envision WPLib Box as containing a set of services that allow very simply configuration and administration of the most common use-cases. For example, adding a project to the box with its own hostname and WordPress installation should be trivially easy, not require the user possess any system administration skills, and it should both _"Just work"_ and _"Never break."_  
 
 Clearly if we provided just a CLI and an end-user admin UI we would enable such configuration and administration but we believe we should go one step better and implement a RESTful API. This API will enable code running on a host computer to call into a box to perform any and all configuration and administration tasks This will empower users and 3rd party developers to create tools for WPLib Box that we'd never envision or simply that we have yet to implement.
 
 Matter of fact, we intend to implement our HOST CLI functionality by having it call our RESTful API which will in turn delegate to the same CLI running inside of WPLib Box. When run outside the box the CLI will call the API and when run inside the box the CLI will actually execute the task.  We also intend to develop our admin user interface using this API.  Or as so many other tech companies like to say, we plan to _"eat our own dog food."_
 
-### Admin UI 
+### Box Admin UI 
 After we have the majority of the `box` CLI tool and the majority of the RESTful API completed we intend to develop an admin user interface for the box using GitHub's [Electron](https://electron.atom.io/) platform for the Mac and Windows desktop app, and [React](https://facebook.github.io/react/) for the Single Page App functionality.  
 
 This Admin UI will mirror the functionality provided by the Box CLI and the RESTful API with the addition of any functionality required that is specific to the Mac and Windows host.
@@ -116,7 +116,7 @@ We do not use the term single-site vs. multisite because we do not want to confu
 
 Our final version 1.0 goal is to move beyond Vagrant and VirtualBox and run within our own self-contained Linux environment that can run as seamlessly as running any desktop application might be.  This is the last step we will tackle before we are ready to release version 1.0.
 
-### The Open Source WPLib Box; Always Free
+## The Open Source WPLib Box; Always Free
 Lastly, our goal for for WordPress developers to **love** WPLib Box and _willingly choose it over any other local development solution and for that we know that we will need to ensure our open-source WPLib Box software is always free to individual developers.
 
 And while we do plan to build a revenue-generating business out of WPLib Box, we pledge to only charge for those things where we have direct hard costs and/or where the benefits-of-use accrue to the non-developers; the project managers, the business people and/or the executive team, not the things that only benefit individual developers. One such example might be tools for secure team development on WPLib Box. Frankly we are building it not quite sure what the business model will be but confident if we build a tool that all WordPress developers love we will find a way to fund our operations.
