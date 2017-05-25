@@ -19,6 +19,8 @@ WPLib Box can currently compose an operating _"stack"_ from the following Instal
 |**KV Store**|[Redis](https://redis.io/)|[memcached](https://memcached.org/)|`container/kvstore`||
 |**<nobr>Process VM</nobr>**|[PHP 7.0](http://php.net/releases/7_0_0.php)|[<nobr>PHP 7.1</nobr>](http://php.net/releases/7_1_0.php) and [<nobr>PHP 5.6</nobr>](http://php.net/releases/5_6_0.php) |`container/processvm`|PHP 7.0 and 5.6 are _(currently)_ implemented in Docker containers but PHP 7.1 has been installed directly to Linux while we wait for an official Docker PHP 7.1 container.|
 
+**Disclaimer:** _Currently all except Caddy and `container/webserver` are not actually implemented as installables, but instead installed directly. However it is our intention to convert them all to installables in the near future._
+
 ### How Installables Work
 Installables are listed in the [`project.json` file](/wplib/wplib-box/blob/master/project.json) for each project that uses WPLib Box. In this JSON file is a list of services that will get automatically configured and made to run whenever `vagrant up` is run. Vagrant delegates to `box startup` which it runs inside in the Linux box _(specifically this script does not run in the Windows or macOS host computer, it runs via SSH tunnelling in WPLib Box.)_
 
